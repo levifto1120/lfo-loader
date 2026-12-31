@@ -10,7 +10,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/levifto1120/lfo-loade
 
 ## Features
 
-- Scripts tab: Load / Unload buttons for CONVERGENCE, THE BLEAK, CORRODE, ROSEIGE, CATCH SEAFOOD, SNATCH FOR FOOD, and DEMONOLOGY - each fetches the obfuscated build from its `lfo-*` repo, unloads the active lfo script first, then runs the new one
+- Scripts tab: Load / Unload buttons for CONVERGENCE, THE BLEAK, CORRODE, ROSEIGE, CATCH SEAFOOD, SNATCH FOR FOOD, DEMONOLOGY, and CASINO PAYBACK - each fetches the obfuscated build from its `lfo-*` repo, unloads the active lfo script first, then runs the new one
 - Active tracking: the loaded script's button flips to Unload, the window title shows `LFO LOADER - NAME`, and scripts that clean themselves up on their own are detected automatically
 - Custom tab: Raw Script URL input + Load Custom Script + Unload Active Script - unloads the active script, fetches any `http(s)` raw Lua URL, and runs it
 - Settings tab: Free Mouse toggle, Unload Active Script, Destroy Loader
